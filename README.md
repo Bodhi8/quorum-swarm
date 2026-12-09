@@ -99,7 +99,8 @@ rows needs Quorum Pro's energy domain.
 ## Quick start (open core)
 
 ```bash
-pip install -e .                         # numpy + networkx only, no API keys
+pip install quorum-swarm                 # numpy + networkx only, no API keys
+# or from a checkout: pip install -e .
 
 quorum plugins                           # what is registered (and what Pro would add)
 quorum run --domain toy --episodes 30    # writes runs/latest/replay.html
