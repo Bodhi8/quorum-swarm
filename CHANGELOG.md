@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.2.0 (unreleased)
+## 0.2.0 (Dec 9, 2026)
 
 - `quorum ablate`: adds one component at a time (routing, self-tuning field, learned
   gate, gate-aware plan choice) on identical scenarios and reports mean and 95%
